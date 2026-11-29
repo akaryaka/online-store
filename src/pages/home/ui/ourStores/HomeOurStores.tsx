@@ -10,7 +10,7 @@ import Title from "@/shared/ui/title";
 import { useState } from "react";
 
 const HomeOurStores = () => {
-  const [idActive, setIdActive] = useState(0);
+  const [idActive, setIdActive] = useState(1);
   return (
     <>
       <div className="mb-[120px]">
@@ -25,14 +25,13 @@ const HomeOurStores = () => {
             return (
               <Button
                 key={button.id}
-                clickEvent={(event) => {
-                  event.target.classList.add("click");
-                  alert(event.target.className);
+                clickEvent={() => {
+                  setIdActive(button.id);
                 }}
                 type={button.type as "text-btn" | "icon-btn"}
                 size={button.size as "s" | "l" | "m"}
                 accent={
-                  button.id != 1
+                  button.id != idActive
                     ? (button.accent as
                         | "greyscale"
                         | "secondary"
