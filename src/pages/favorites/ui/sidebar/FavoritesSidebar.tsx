@@ -1,6 +1,7 @@
 import MinusIcon from "@/widgets/icons/MinusIcon";
 import Button from "@/shared/ui/button/Button";
 import { Slider, Switch } from "@mui/material";
+import TextField from "@/shared/ui/textField";
 // import { useState } from "react";
 
 const FavoritesSidebar = () => {
@@ -29,17 +30,15 @@ const FavoritesSidebar = () => {
           </Button>
         </div>
         <div className="flex items-center mb-[40px]">
-          <input
-            className="w-[124px] border border-[#BFBFBF] rounded-[4px] bg-[#fff] p-[8px_16px]"
-            type="text"
-            value={1}
-          />
+          <TextField className="w-[124px]" value="1" />
           <MinusIcon fill="#414141" />
-          <input
+          <TextField className="w-[124px]" value="100" />
+
+          {/* <input
             className="w-[124px] border border-[#BFBFBF] rounded-[4px] bg-[#fff] p-[8px_16px]"
             type="text"
             value={100}
-          />
+          /> */}
         </div>
         <Slider
           className="mb-[40px]"
