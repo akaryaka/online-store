@@ -52,7 +52,7 @@ const Home = () => {
           }}
           loop
           speed={2000}
-          style={{ width: "100%" }}
+          style={{ width: "100%", zIndex: 0 }}
         >
           {slides.map((s) => (
             <SwiperSlide key={s.id}>
