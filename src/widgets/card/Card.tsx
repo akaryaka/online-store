@@ -15,6 +15,7 @@ const Card = ({
   priceSales,
   balance = "1",
   img,
+  link,
   type = "product",
   rating = 3,
 }: Props) => {
@@ -126,7 +127,7 @@ const Card = ({
               </div>
             </div>
           )}
-          <Link target="_blank" to="/catalog/category/product">
+          <Link target="_blank" to={`/catalog/category/${link}`}>
             {loading ? (
               <Text size="s">{title}</Text>
             ) : (

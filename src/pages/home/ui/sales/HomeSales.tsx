@@ -13,12 +13,14 @@ const salesCards = [
     priceSales: "44,50",
     title: "Г/Ц Блинчики с мясом вес, Россия",
     img: product1,
+    link: "product1",
     rating: 2,
     favorites: false,
   },
   {
     id: 2,
     img: product2,
+    link: "product2",
     price: "50,50",
     priceSales: "44,50",
     title: "Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное...",
@@ -31,6 +33,7 @@ const salesCards = [
     priceSales: "44,50",
     title: "Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон и Тоскан...",
     img: product3,
+    link: "product3",
     rating: 5,
     favorites: false,
   },
@@ -40,6 +43,7 @@ const salesCards = [
     priceSales: "44,50",
     title: "Сосиски вареные МЯСНАЯ ИСТОРИЯ Молочные и С сыро...",
     img: product4,
+    link: "product4",
     rating: 4,
     favorites: false,
   },
@@ -63,6 +67,7 @@ const HomeSales = () => {
                 priceSales={card.priceSales}
                 title={card.title}
                 img={card.img}
+                link={card.link}
                 rating={card.rating}
                 favorites={card.favorites}
               />

@@ -7,4 +7,5 @@ export interface Props {
   type: "product" | "sale" | "balance" | string;
   rating: number;
   favorites: boolean;
+  link?: string;
 }
