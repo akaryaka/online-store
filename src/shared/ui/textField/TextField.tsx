@@ -5,6 +5,7 @@ const TextField = ({
   placeholder,
   children,
   value,
+  type,
   className,
   ...props
 }: Props) => {
@@ -19,7 +20,7 @@ const TextField = ({
       >
         <input
           className="p-[8px_16px] outline-none w-[100%] "
-          type="text"
+          type={type}
           value={value}
           placeholder={placeholder}
         />
