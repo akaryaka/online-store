@@ -127,7 +127,7 @@ const Card = ({
               </div>
             </div>
           )}
-          <Link target="_blank" to={`/catalog/category/${link}`}>
+          <Link target="_blank" to={`/catalog/category/product/${link}`}>
             {loading ? (
               <Text size="s">{title}</Text>
             ) : (
