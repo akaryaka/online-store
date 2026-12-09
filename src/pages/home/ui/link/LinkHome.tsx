@@ -8,6 +8,7 @@ const LinkHome = ({ title, path }: LinkHomeProps) => {
     <>
       <Link
         className="flex items-center gap-[25px] max-[767px]:gap-[0]"
+        target="_blank"
         to={path}
       >
         <Text size="s" className="text-[#606060]">
