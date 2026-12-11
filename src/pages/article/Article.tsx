@@ -9,8 +9,12 @@ import Container from "@/widgets/container";
 import Crumbs from "@/widgets/crumbs";
 import article1 from "@images/article1.png";
 import { articles } from "@/entities/articles/articles";
+import { useParams } from "react-router";
 
 const Article = () => {
+  const { articleId } = useParams();
+  const articleCurrent = articles.find((p: any) => p.link === articleId);
+
   return (
     <>
       <Layout title="Статья">
@@ -20,9 +24,14 @@ const Article = () => {
           </Container>
           <div>
             <Container>
-              {articles.map((article) => (
-                <div key={article.id}>{article.title}</div>
-              ))}
+              {articleCurrent ? (
+                <span>{articleCurrent.title}</span>
+              ) : (
+                "not found"
+              )}
+              {/* {articles.map((article) => ( */}
+              {/* <div key={article.id}>{article.title}</div> */}
+              {/* ))} */}
               <Title className="mb-[10px]" size="m">
                 ЗОЖ или ФАСТФУД. А вы на чьей стороне? Голосуем!
               </Title>
