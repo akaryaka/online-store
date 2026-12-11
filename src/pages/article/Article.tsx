@@ -8,6 +8,7 @@ import Title from "@/shared/ui/title";
 import Container from "@/widgets/container";
 import Crumbs from "@/widgets/crumbs";
 import article1 from "@images/article1.png";
+import { articles } from "@/entities/articles/articles";
 
 const Article = () => {
   return (
@@ -19,6 +20,9 @@ const Article = () => {
           </Container>
           <div>
             <Container>
+              {articles.map((article) => (
+                <div key={article.id}>{article.title}</div>
+              ))}
               <Title className="mb-[10px]" size="m">
                 ЗОЖ или ФАСТФУД. А вы на чьей стороне? Голосуем!
               </Title>

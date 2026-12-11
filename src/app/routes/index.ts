@@ -46,6 +46,6 @@ export const routes = [
   { id: 15, path: "/contacts", element: Contacts },
   // для теста, исправлю)
   { id: 16, path: "/search", element: Search },
-  { id: 17, path: "/article", element: Article },
+  { id: 17, path: "/article/:articleId", element: Article },
   { id: 18, path: "*", element: Page_404 },
 ];
