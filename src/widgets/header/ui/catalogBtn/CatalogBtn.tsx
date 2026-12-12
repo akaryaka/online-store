@@ -25,7 +25,7 @@ const CatalogBtn = () => {
                   <Link
                     target="_blank"
                     className="text-[16px] font-bold leading-[150%] text-[#414141] hover:text-[#FF6633] transition-all"
-                    to={item.link}
+                    to={`/catalog/category/${item.link}`}
                   >
                     {item.title}
                   </Link>

@@ -23,17 +23,10 @@ export const routes = [
   { id: 3, path: "/favorites", element: Favorites },
   { id: 4, path: "/shoppingcart", element: ShoppingCart },
   { id: 5, path: "/about", element: About },
-  {
-    id: 6,
-    path: "/catalog",
-    element: Catalog,
-    children: [
-      {
-        path: "/:productId",
-      },
-    ],
-  },
-  { id: 7, path: "/catalog/category", element: Category },
+  // страница списка категорий
+  { id: 6, path: "/catalog", element: Catalog },
+  // страница товаров определенной категории
+  { id: 7, path: "/catalog/category/:categoryId", element: Category },
   { id: 8, path: "/vacancies", element: Vacancies },
   { id: 9, path: "/allboughtbefore", element: AllBoughtBefore },
   { id: 10, path: "/allnewproducts", element: AllNewProducts },

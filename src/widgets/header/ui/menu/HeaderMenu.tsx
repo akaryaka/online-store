@@ -1,10 +1,7 @@
 import { Link } from "react-router";
-// import { useLocation } from "react-router";
 import { menu } from "../../models/menu";
 
 const HeaderMenu = () => {
-  // const location = useLocation();
-
   return (
     <>
       <ul className="flex items-center gap-[24px] max-[1300px]:gap-[16px] mr-[24px] max-[1300px]:mr-[16px] max-[991px]:mr-[10px] max-[767px]:hidden">

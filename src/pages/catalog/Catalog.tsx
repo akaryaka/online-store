@@ -24,7 +24,7 @@ const Catalog = () => {
                 return (
                   <CatalogItem
                     key={item.id}
-                    link={item.link}
+                    link={`/catalog/category/${item.link}`}
                     img={item.img}
                     size={item.size}
                     title={item.title}
