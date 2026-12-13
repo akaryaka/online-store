@@ -53,6 +53,10 @@ body {
 .css-xvk2i-MuiSlider-track {
   border-color: var(--color-secondary) !important;
   background-color: var(--color-secondary) !important;
+}
 
+
+.css-1r1jhet-MuiSlider-thumb {
+  border: 1px solid #fff;
 }
 

@@ -1,15 +1,31 @@
 import MinusIcon from "@/widgets/icons/MinusIcon";
 import Button from "@/shared/ui/button/Button";
-import { Slider, Switch } from "@mui/material";
+import { Box, Slider, Switch } from "@mui/material";
 import TextField from "@/shared/ui/textField";
-// import { useState } from "react";
+// import React from "react";
+import { useState } from "react";
 
 const FavoritesSidebar = () => {
-  // const [value, setValue] = useState<number[]>([20, 37]);
+  const minDistance = 10;
+  const [value1, setValue1] = useState<number[]>([1, 100]);
+  // const [value1, setValue1] = useState<number[]>([1, 100]);
 
-  // const handleChange = (newValue: number[]) => {
-  //   setValue(newValue);
-  // };
+  const handleChange1 = (
+    event: Event,
+    newValue: number[],
+    activeThumb: number,
+  ) => {
+    if (activeThumb === 0) {
+      setValue1([Math.min(newValue[0], value1[1] - minDistance), value1[1]]);
+    } else {
+      setValue1([value1[0], Math.max(newValue[1], value1[0] + minDistance)]);
+    }
+  };
+
+  const clearPriceFilter = () => {
+    setValue1([1, 100]);
+  };
+
   return (
     <>
       <div className="sidebar w-[272px]">
@@ -22,6 +38,7 @@ const FavoritesSidebar = () => {
           <div className="text-[16px] leading-[150%]">Цена</div>
           <Button
             type="text-btn"
+            clickEvent={clearPriceFilter}
             accent="greyscale"
             size="s"
             className="items-center p-[8px_16px]"
@@ -30,31 +47,31 @@ const FavoritesSidebar = () => {
           </Button>
         </div>
         <div className="flex items-center mb-[40px]">
-          <TextField className="w-[124px]" value="1" />
+          <TextField className="w-[124px]" value={value1[0]} />
           <MinusIcon fill="#414141" />
-          <TextField className="w-[124px]" value="100" />
-
-          {/* <input
-            className="w-[124px] border border-[#BFBFBF] rounded-[4px] bg-[#fff] p-[8px_16px]"
-            type="text"
-            value={100}
-          /> */}
+          <TextField className="w-[124px]" value={value1[1]} />
         </div>
-        <Slider
-          className="mb-[40px]"
-          // value={value}
-          // onChange={handleChange}
-          getAriaLabel={() => "Temperature range"}
-        />
+        <Box sx={{ width: "100%" }}>
+          <Slider
+            getAriaLabel={() => "Minimum distance"}
+            value={value1}
+            onChange={handleChange1}
+            valueLabelDisplay="auto"
+            disableSwap
+          />
+        </Box>
         <ul className="mb-[40px]">
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
-            Молоко
+            <span>Молоко</span>
+            <span>| место для чекбокса</span>
           </li>
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
-            Сливки
+            <span>Сливки</span>
+            <span>| место для чекбокса</span>
           </li>
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
-            Яйцо
+            <span>Яйцо</span>
+            <span>| место для чекбокса</span>
           </li>
         </ul>
         <div className="flex items-center gap-[10px] mb-[40px]">

@@ -6,30 +6,50 @@ import Button from "@/shared/ui/button/Button";
 import product1 from "@images/product1.png";
 import Card from "@/widgets/card/Card";
 import Text from "@/shared/ui/text";
+import { useState } from "react";
 
 const FavoritesContent = () => {
+  const [tagsFavorites, setTagsFavorites] = useState([
+    { id: 1, text: "Цена от 99 до 2599", visible: true },
+    { id: 2, text: "Молоко", visible: true },
+  ]);
+
+  const clearTags = () => {
+    setTagsFavorites([]);
+  };
+
   return (
     <>
       <div className="content grow">
         <div className="flex  gap-[24px] mb-[40px]">
-          <Button
-            type="text-btn"
-            size="m"
-            accent="secondary"
-            rightIcon={<ResetIcon fill="#fff" />}
-            className="p-[8px_16px] flex items-center gap-[8px]"
-          >
-            <Text size="s">Цена от 99 до 2599</Text>
-          </Button>
-          <Button
-            type="text-btn"
-            size="m"
-            accent="greyscale"
-            rightIcon={<ResetIcon fill="#414141" />}
-            className="p-[8px_16px] flex items-center gap-[8px]"
-          >
-            <Text size="s">Очистить</Text>
-          </Button>
+          {tagsFavorites.map(
+            (tag) =>
+              tag.visible && (
+                <Button
+                  key={tag.id}
+                  clickEvent={() => alert(tag.id)}
+                  type="text-btn"
+                  size="m"
+                  accent="secondary"
+                  rightIcon={<ResetIcon fill="#fff" />}
+                  className="p-[8px_16px] flex items-center gap-[8px]"
+                >
+                  {tag.text}
+                </Button>
+              ),
+          )}
+          {tagsFavorites.length > 0 && (
+            <Button
+              clickEvent={clearTags}
+              type="text-btn"
+              size="m"
+              accent="greyscale"
+              rightIcon={<ResetIcon fill="#414141" />}
+              className="p-[8px_16px] flex items-center gap-[8px]"
+            >
+              <Text size="s">Очистить</Text>
+            </Button>
+          )}
         </div>
         <div className="cards grid grid-cols-3 grid-rows-2 gap-[40px] mb-[40px]">
           <Card
@@ -40,48 +60,6 @@ const FavoritesContent = () => {
             img={product1}
             rating={2}
           />
-          {/* <Card
-            type="sale"
-            title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное..."
-            price="140,50"
-            priceSales="69,99"
-            favorites={false}
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="sale"
-            title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное..."
-            price="140,50"
-            priceSales="69,99"
-            favorites={false}
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            price="139,99"
-            favorites={false}
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            price="139,99"
-            favorites={false}
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            price="139,99"
-            favorites={false}
-            img={product1}
-            rating={2}
-          /> */}
         </div>
         <div className="flex justify-center mb-[40px]">
           <Button

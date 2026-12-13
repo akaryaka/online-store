@@ -5,7 +5,7 @@ export interface Props extends DetailedHTMLProps<
   HTMLDivElement
 > {
   placeholder?: string;
-  value?: string;
+  value?: string | any;
   type?: string;
   icon?: ReactNode;
 }
