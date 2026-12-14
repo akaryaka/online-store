@@ -6,41 +6,49 @@ import Card from "@/widgets/card/Card";
 import product1 from "@images/product1.png";
 import CategoryPagination from "../pagination/CategoryPagination";
 import Text from "@/shared/ui/text";
+import { useState } from "react";
 
 const CategoryCardList = () => {
+  const [tagsFavorites, setTagsFavorites] = useState([
+    { id: 1, text: "Фильтр 4", visible: true },
+    { id: 2, text: "Цена от 99 до 2599", visible: true },
+  ]);
+
+  const clearTags = () => {
+    setTagsFavorites([]);
+  };
   return (
     <>
       <div className="content grow">
         <div className="flex gap-[24px] mb-[40px]">
-          <Button
-            type="text-btn"
-            size="s"
-            rightIcon={<ResetIcon fill="#fff" />}
-            accent="secondary"
-            className="p-[8px] flex items-center gap-[8px]"
-          >
-            <Text size="s" className="mr-[auto]">
-              Фильтр 4
-            </Text>
-          </Button>
-          <Button
-            type="text-btn"
-            size="s"
-            rightIcon={<ResetIcon fill="#fff" />}
-            accent="secondary"
-            className="p-[8px] flex items-center gap-[8px]"
-          >
-            <Text size="s">Цена от 99 до 2599</Text>
-          </Button>
-          <Button
-            type="text-btn"
-            size="s"
-            accent="greyscale"
-            rightIcon={<ResetIcon fill="#414141" />}
-            className="items-center gap-[8px]"
-          >
-            <Text size="s">Очистить фильтры</Text>
-          </Button>
+          {tagsFavorites.map(
+            (tag) =>
+              tag.visible && (
+                <Button
+                  key={tag.id}
+                  clickEvent={() => alert(tag.id)}
+                  type="text-btn"
+                  size="m"
+                  accent="secondary"
+                  rightIcon={<ResetIcon fill="#fff" />}
+                  className="p-[8px_16px] flex items-center gap-[8px]"
+                >
+                  {tag.text}
+                </Button>
+              ),
+          )}
+          {tagsFavorites.length > 0 && (
+            <Button
+              clickEvent={clearTags}
+              type="text-btn"
+              size="s"
+              accent="greyscale"
+              rightIcon={<ResetIcon fill="#414141" />}
+              className="p-[8px_16px] flex items-center gap-[8px]"
+            >
+              <Text size="s">Очистить</Text>
+            </Button>
+          )}
         </div>
         <div className="cards grid grid-cols-3 grid-rows-2 gap-[40px] mb-[40px]">
           <Card

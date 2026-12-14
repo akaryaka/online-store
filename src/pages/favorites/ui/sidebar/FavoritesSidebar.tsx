@@ -2,13 +2,11 @@ import MinusIcon from "@/widgets/icons/MinusIcon";
 import Button from "@/shared/ui/button/Button";
 import { Box, Slider, Switch } from "@mui/material";
 import TextField from "@/shared/ui/textField";
-// import React from "react";
 import { useState } from "react";
 
 const FavoritesSidebar = () => {
   const minDistance = 10;
   const [value1, setValue1] = useState<number[]>([1, 100]);
-  // const [value1, setValue1] = useState<number[]>([1, 100]);
 
   const handleChange1 = (
     event: Event,
