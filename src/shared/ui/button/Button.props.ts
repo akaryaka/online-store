@@ -4,7 +4,7 @@ export interface Props extends DetailedHTMLProps<
   HTMLAttributes<HTMLButtonElement>,
   HTMLButtonElement
 > {
-  size: "l" | "m" | "s";
+  size?: "l" | "m" | "s";
   accent:
     | "secondary"
     | "primary"
@@ -12,7 +12,8 @@ export interface Props extends DetailedHTMLProps<
     | "greyscale"
     | "error"
     | "default"
-    | "secondaryDisabled";
+    | "secondaryDisabled"
+    | "transparent";
   icon?: React.ReactNode;
   leftIcon?: React.ReactNode;
   rightIcon?: React.ReactNode;

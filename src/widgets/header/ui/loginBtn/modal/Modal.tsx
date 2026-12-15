@@ -8,8 +8,9 @@ import TextField from "@/shared/ui/textField";
 import Text from "@/shared/ui/text";
 import { useEffect, useState } from "react";
 import type { ModalProps } from "./Modal.props";
-import ArrowIcon from "@/widgets/icons/ArrowIcon";
 import BackArrow from "@/widgets/icons/BackArrow";
+
+// import EyeHide from "@shared/assets/images/eye-hide.svg?react";
 
 const Modal = ({ display, modalHidden }: ModalProps) => {
   const [modalDisplay, setModalDisplay] = useState(display);
@@ -66,65 +67,54 @@ const Modal = ({ display, modalHidden }: ModalProps) => {
     }
   }, [display]);
 
-  return (
-    <>
-      <div
-        onClick={modalClose}
-        className={`modal w-[100%] z-[1000] ${display} fixed top-[0px] left-[0px] h-[100vh] bg-[#000] flex justify-center bg-[rgba(252,213,186,0.8)] items-center`}
-      >
-        <div
-          className={`login ${loginDisplay} relative p-[72px_80px_40px_80px] bg-[#fff] w-[420px] h-[431px] rounded-[4px]`}
+  const Login = () => {
+    return (
+      <>
+        <h2 className="mb-[32px] text-center font-bold text-[24px] leading-[150% text-[#414141]]">
+          Вход
+        </h2>
+        <label
+          className="text-[18px] leading-[150%] text-[#8F8F8F]"
+          htmlFor="modal-signin-input"
         >
-          <button
-            onClick={() => setModalDisplay(modalHidden)}
-            className="btn-close-modal absolute right-[0px] top-[0px] cursor-pointer bg-[#F3F2F1] p-[8px]"
-          >
-            <div
-              className="pointer-events-none
-"
-            >
-              <CloseIcon />
-            </div>
-          </button>
-          <h2 className="mb-[32px] text-center font-bold text-[24px] leading-[150% text-[#414141]]">
-            Вход
-          </h2>
-          <label
-            className="text-[18px] leading-[150%] text-[#8F8F8F]"
-            htmlFor="modal-signin-input"
-          >
-            Телефон
-          </label>
-          <TextField
-            style={{ caretColor: "#fff" }}
-            className="mb-[32px] h-[auto] text-[24px] text-[#414141]"
-            id="modal-signin-input"
-            placeholder="8-800-555 3535"
-          />
+          Телефон
+        </label>
+        <TextField
+          style={{ caretColor: "#fff" }}
+          className="mb-[32px] h-[auto] text-[24px] text-[#414141]"
+          id="modal-signin-input"
+          placeholder="8-800-555 3535"
+        />
+        <Button
+          size="l"
+          clickEvent={passOpen}
+          accent="primaryDisabled"
+          type="text-btn"
+          className="text-[24px] leading-[150%] justify-center items-center p-[16px] w-[100%] mb-[32px]"
+        >
+          Вход
+        </Button>
+        <div className="flex justify-between items-center pr-[16px]">
           <Button
-            size="l"
-            clickEvent={passOpen}
-            accent="primaryDisabled"
             type="text-btn"
-            className="text-[24px] leading-[150%] justify-center items-center p-[16px] w-[100%] mb-[32px]"
+            size="m"
+            accent="default"
+            clickEvent={signUpOpen}
+            className="w-[121px] items-center justify-center border text-[#70C05B] border-[#70C05B] text-center"
           >
-            Вход
+            Регистрация
           </Button>
-          <div className="flex justify-between items-center pr-[16px]">
-            <Button
-              type="text-btn"
-              size="m"
-              accent="default"
-              clickEvent={signUpOpen}
-              className="w-[121px] items-center justify-center border text-[#70C05B] border-[#70C05B] text-center"
-            >
-              Регистрация
-            </Button>
-            <a href="#" className="text-[#606060] text-[12px] leading-[150%]">
-              Забыли пароль?
-            </a>
-          </div>
+          <a href="#" className="text-[#606060] text-[12px] leading-[150%]">
+            Забыли пароль?
+          </a>
         </div>
+      </>
+    );
+  };
+
+  const ConfirmPassword = () => {
+    return (
+      <>
         <div
           className={`pass ${passDisplay} relative p-[72px_80px_40px_80px] bg-[#fff] w-[420px] h-[431px] rounded-[4px]`}
         >
@@ -162,19 +152,27 @@ const Modal = ({ display, modalHidden }: ModalProps) => {
           <div className="flex justify-between items-center pr-[16px]">
             <Button
               clickEvent={returnLoginOpen}
+              className="text-[#606060] gap-[8px]"
               icon
               leftIcon={<BackArrow />}
               type="text-btn"
-              size="m"
-              accent="default"
+              accent="transparent"
             >
               Вернуться
             </Button>
+
             <a href="#" className="text-[#606060] text-[12px] leading-[150%]">
               Забыли пароль?
             </a>
           </div>
         </div>
+      </>
+    );
+  };
+
+  const SignUp = () => {
+    return (
+      <>
         <div
           className={`signup ${signUpDisplay} relative p-[72px_80px_40px_80px] bg-[#fff] w-[687px] rounded-[4px]`}
         >
@@ -302,6 +300,31 @@ const Modal = ({ display, modalHidden }: ModalProps) => {
             </Button>
           </div>
         </div>
+      </>
+    );
+  };
+
+  return (
+    <>
+      <div
+        onClick={modalClose}
+        className={`modal w-[100%] z-[1000] ${display} fixed top-[0px] left-[0px] h-[100vh] bg-[#000] flex justify-center bg-[rgba(252,213,186,0.8)] items-center`}
+      >
+        <div
+          className={`login ${loginDisplay} relative p-[72px_80px_40px_80px] bg-[#fff] w-[420px] h-[431px] rounded-[4px]`}
+        >
+          <button
+            onClick={() => setModalDisplay(modalHidden)}
+            className="btn-close-modal absolute right-[0px] top-[0px] cursor-pointer bg-[#F3F2F1] p-[8px]"
+          >
+            <div className="pointer-events-none">
+              <CloseIcon />
+            </div>
+          </button>
+          <Login />
+        </div>
+        <ConfirmPassword />
+        <SignUp />
       </div>
     </>
   );

@@ -13,13 +13,13 @@ const TextField = ({
     <>
       <div
         className={cn(
-          "pr-[8px] h-[40px] bg-[#fff] flex items-center border focus:shadow-[4px_8px_16px_rgba(112,192,91,0.2)] border-[#BFBFBF] rounded-[4px]",
+          "pr-[8px] focus-within:border-[#70C05B] focus-within:shadow-[4px_8px_16px_rgba(112,192,91,0.2)] h-[40px] bg-[#fff] flex items-center border border-[#BFBFBF] rounded-[4px]",
           className,
           { ...props },
         )}
       >
         <input
-          className="p-[8px_16px] outline-none w-[100%] "
+          className="p-[8px_16px] outline-none w-[100%]"
           type={type}
           value={value}
           placeholder={placeholder}
