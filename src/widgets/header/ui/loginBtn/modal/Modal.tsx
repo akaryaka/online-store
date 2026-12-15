@@ -8,6 +8,8 @@ import TextField from "@/shared/ui/textField";
 import Text from "@/shared/ui/text";
 import { useEffect, useState } from "react";
 import type { ModalProps } from "./Modal.props";
+import ArrowIcon from "@/widgets/icons/ArrowIcon";
+import BackArrow from "@/widgets/icons/BackArrow";
 
 const Modal = ({ display, modalHidden }: ModalProps) => {
   const [modalDisplay, setModalDisplay] = useState(display);
@@ -160,6 +162,8 @@ const Modal = ({ display, modalHidden }: ModalProps) => {
           <div className="flex justify-between items-center pr-[16px]">
             <Button
               clickEvent={returnLoginOpen}
+              icon
+              leftIcon={<BackArrow />}
               type="text-btn"
               size="m"
               accent="default"
