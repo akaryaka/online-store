@@ -44,7 +44,7 @@ const slides = [
 const Home = () => {
   return (
     <>
-      <ProductsList />
+      {/* <ProductsList /> */}
       <Layout title="Главная">
         {/* <HomeBanner /> */}
         <Swiper
