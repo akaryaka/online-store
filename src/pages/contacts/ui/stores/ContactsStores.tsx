@@ -5,6 +5,8 @@ import MarketIcon4 from "@/widgets/icons/contactsPage/MarketIcon4";
 import LocationIcon from "@/widgets/icons/contacts/LocationIcon";
 import Button from "@/shared/ui/button/Button";
 import ContactsStore from "./ui/ContactsStore";
+import { useState } from "react";
+import { buttons } from "@/pages/home/ui/ourStores/models/buttons";
 
 const storeList = [
   {
@@ -34,6 +36,7 @@ const storeList = [
 ];
 
 const ContactsStores = () => {
+  const [idActive, setIdActive] = useState(1);
   return (
     <>
       <div>
@@ -41,15 +44,40 @@ const ContactsStores = () => {
           Наши магазины
         </h2>
         <div className="flex gap-[24px] mb-[32px]">
-          <Button
+          {buttons.map((btn) => (
+            <Button
+              key={btn.id}
+              clickEvent={() => {
+                setIdActive(btn.id);
+              }}
+              type={btn.type as "text-btn" | "icon-btn"}
+              size={btn.size as "s" | "l" | "m"}
+              accent={
+                btn.id != idActive
+                  ? (btn.accent as
+                      | "greyscale"
+                      | "secondary"
+                      | "primary"
+                      | "primaryDisabled"
+                      | "error"
+                      | "default"
+                      | "secondaryDisabled")
+                  : "secondary"
+              }
+              className={`${btn.btnClass} `}
+            >
+              {btn.text}
+            </Button>
+          ))}
+          {/* <Button
             size="m"
             type="text-btn"
             accent="secondary"
             className="items-center p-[8px_16px]"
           >
             п.Щельяюр
-          </Button>
-          <Button
+          </Button> */}
+          {/* <Button
             size="m"
             type="text-btn"
             accent="greyscale"
@@ -72,7 +100,7 @@ const ContactsStores = () => {
             className="items-center p-[8px_16px]"
           >
             д.Диюр
-          </Button>
+          </Button> */}
         </div>
         <div className="flex gap-[80px] mb-[32px]">
           {storeList.map((store) => {
