@@ -1,5 +1,5 @@
 import Container from "@/widgets/container/Container";
-import { articles } from "./models/articles";
+import { articles } from "@/entities/articles/articles";
 import Button from "@/shared/ui/button";
 
 const AllArticlesList = () => {

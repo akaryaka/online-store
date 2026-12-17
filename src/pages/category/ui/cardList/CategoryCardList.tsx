@@ -3,9 +3,9 @@ import ChevronDownIcon from "@/widgets/icons/ChevronDownIcon";
 import ResetIcon from "@/widgets/icons/resetIcon/ResetIcon";
 import Button from "@/shared/ui/button/Button";
 import Card from "@/widgets/card/Card";
-import product1 from "@images/product1.png";
 import CategoryPagination from "../pagination/CategoryPagination";
 import Text from "@/shared/ui/text";
+import { list } from "@/entities/cards/list";
 import { useState } from "react";
 
 const CategoryCardList = () => {
@@ -51,56 +51,16 @@ const CategoryCardList = () => {
           )}
         </div>
         <div className="cards grid grid-cols-3 grid-rows-2 gap-[40px] mb-[40px]">
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            favorites={false}
-            price="139,99"
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="sale"
-            title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное ..."
-            favorites={false}
-            price="140,50"
-            priceSales="69,99"
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="sale"
-            title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное ..."
-            favorites={false}
-            price="140,50"
-            priceSales="69,99"
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            favorites={false}
-            price="139,99"
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            favorites={false}
-            price="139,99"
-            img={product1}
-            rating={2}
-          />
-          <Card
-            type="product"
-            title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-            favorites={false}
-            price="139,99"
-            img={product1}
-            rating={2}
-          />
+          {list.map((item: any) => (
+            <Card
+              type="product"
+              title={item.title}
+              favorites={false}
+              price={item.price}
+              img={item.img}
+              rating={item.rating}
+            />
+          ))}
         </div>
         <div className="flex justify-center mb-[40px]">
           <Button

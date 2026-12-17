@@ -3,7 +3,7 @@ import Crumbs from "@/widgets/crumbs";
 import Title from "@/shared/ui/title";
 import CatalogItem from "./ui/item/CatalogItem";
 import Layout from "@app/layout";
-import { catalogList } from "./model/catalogList";
+import { catalogList } from "@/entities/catalog/catalogList";
 
 const Catalog = () => {
   return (

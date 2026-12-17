@@ -1,11 +1,11 @@
 import Button from "@/shared/ui/button/Button";
-import { buttons } from "./models/buttons";
+import { buttons } from "@/entities/map/buttons";
 import {
   YMap,
   YMapDefaultFeaturesLayer,
   YMapDefaultSchemeLayer,
   YMapMarker,
-} from "./models/map";
+} from "@/entities/map/map";
 import Title from "@/shared/ui/title";
 import { useState } from "react";
 

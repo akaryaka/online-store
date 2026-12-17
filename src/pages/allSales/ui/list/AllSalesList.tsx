@@ -1,5 +1,5 @@
 import Container from "@/widgets/container/Container";
-import { salesCards } from "./models/salesCards";
+import { salesCards } from "@/entities/allSales/salesCards";
 import Card from "@/widgets/card/Card";
 
 const AllSalesList = () => {

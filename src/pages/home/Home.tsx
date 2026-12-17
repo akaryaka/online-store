@@ -11,9 +11,7 @@ import bannerBg2 from "@images/banner-bg2.png";
 import bannerContent2 from "@images/banner-2-content.png";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, EffectFade } from "swiper/modules";
-
 import "swiper/css";
-import { ProductsList } from "@/store/parts/ProductsList";
 
 const slides = [
   { id: 1, component: <HomeBanner /> },

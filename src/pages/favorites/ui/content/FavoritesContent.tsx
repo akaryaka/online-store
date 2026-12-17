@@ -7,12 +7,10 @@ import product1 from "@images/product1.png";
 import Card from "@/widgets/card/Card";
 import Text from "@/shared/ui/text";
 import { useState } from "react";
+import { tagsList } from "@/entities/favorites/tagsList";
 
 const FavoritesContent = () => {
-  const [tagsFavorites, setTagsFavorites] = useState([
-    { id: 1, text: "Цена от 99 до 2599", visible: true },
-    { id: 2, text: "Молоко", visible: true },
-  ]);
+  const [tagsFavorites, setTagsFavorites] = useState(tagsList);
 
   const clearTags = () => {
     setTagsFavorites([]);

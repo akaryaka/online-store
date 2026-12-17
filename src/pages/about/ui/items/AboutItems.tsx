@@ -1,6 +1,6 @@
 import Container from "@/widgets/container/Container";
 import AboutItem from "./ui/AboutItem";
-import { itemsList } from "./models/itemList";
+import { itemsList } from "@/entities/about/itemList";
 
 const AboutItems = () => {
   return (

@@ -29,9 +29,6 @@ const Article = () => {
               ) : (
                 "not found"
               )}
-              {/* {articles.map((article) => ( */}
-              {/* <div key={article.id}>{article.title}</div> */}
-              {/* ))} */}
               <Title className="mb-[10px]" size="m">
                 ЗОЖ или ФАСТФУД. А вы на чьей стороне? Голосуем!
               </Title>
