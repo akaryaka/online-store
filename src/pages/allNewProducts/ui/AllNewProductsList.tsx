@@ -1,7 +1,6 @@
 import Container from "@/widgets/container";
 import Card from "@/widgets/card/Card";
 import { newProducts } from "@/entities/allNewProducts/newProducts";
-// import { newProducts } from "./models/newProducts";
 
 const AllNewProductsList = () => {
   return (

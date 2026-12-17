@@ -2,7 +2,7 @@ import Button from "@/shared/ui/button";
 import Text from "@/shared/ui/text";
 import cn from "classnames";
 import type { OrderCounterBtnProps } from "../models/OrderCounterBtn.props";
-import { bgButtons } from "../models/bgButtonsList";
+import { bgButtons } from "@/entities/manager/bgButtons";
 
 const OrderCounterBtn = ({
   date,

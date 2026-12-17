@@ -3,7 +3,7 @@ import Crumbs from "@/widgets/crumbs";
 import Title from "@/shared/ui/title";
 import Layout from "@app/layout";
 import VacanciesItem from "./ui/VaconciesItem";
-import { vacancies } from "./models/vacancies";
+import { vacancies } from "@/entities/vacancies/vacancies";
 
 const Vacancies = () => {
   return (
