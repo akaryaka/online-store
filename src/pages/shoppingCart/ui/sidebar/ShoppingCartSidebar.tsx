@@ -1,6 +1,7 @@
 import { Switch } from "@mui/material";
 import SmileIcon from "@/widgets/icons/SmileIcont";
 import Button from "@/shared/ui/button/Button";
+import { Link } from "react-router";
 
 const ShoppingCartSidebar = () => {
   return (
@@ -54,6 +55,7 @@ const ShoppingCartSidebar = () => {
           >
             Оформить заказ
           </Button>
+          <Link to={"/ordersmanager"}>order</Link>
         </div>
       </div>
     </>
