@@ -8,9 +8,17 @@ import {
 } from "@/entities/map/map";
 import Title from "@/shared/ui/title";
 import { useState } from "react";
+import { Map } from "./Map";
 
 const HomeOurStores = () => {
   const [idActive, setIdActive] = useState(1);
+  const [activeMap, setActiveMap] = useState(true);
+  const [coord, setCoord] = useState([0, 0, 0, 0]);
+
+  function changeMark() {
+    setCoord([37.588144, 55.733842, 37.588144, 55.733842]);
+  }
+
   return (
     <>
       <div className="mb-[120px]">
@@ -50,18 +58,17 @@ const HomeOurStores = () => {
           })}
         </div>
         <div className="h-[354px] w-[100%]">
-          <YMap
-            location={{ center: [37.588144, 55.733842], zoom: 9 }}
-            mode="vector"
-          >
-            <YMapDefaultSchemeLayer />
-            <YMapDefaultFeaturesLayer />
-            <YMapMarker coordinates={[37.588144, 55.733842]} draggable={true}>
-              <section>
-                <h1>You can drag this header</h1>
-              </section>
-            </YMapMarker>
-          </YMap>
+          {activeMap ? (
+            <Map
+              centerLang={coord[0]}
+              centerLat={coord[1]}
+              coordLang={coord[2]}
+              coordLat={coord[3]}
+            />
+          ) : (
+            <span>Ошибка загрузки карты</span>
+          )}
+          <button onClick={changeMark}>set coord</button>
         </div>
       </div>
     </>
