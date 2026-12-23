@@ -23,7 +23,15 @@ const Product = () => {
               <ProductCrumbs linkText={product?.title} />
             </div>
             {product ? product.link : "not found"}
-            <ProductInfo />
+            <ProductInfo
+              title={product?.title}
+              articul={product?.articul}
+              price={product?.price}
+              priceSales={product?.priceSales}
+              brand={product?.brand}
+              country={product?.country}
+              weight={product?.weight}
+            />
             <ProductPurchases />
             <div className="reviews mb-[120px]">
               <header className="flex justify-between items-center mb-[40px] pr-[7px]">
