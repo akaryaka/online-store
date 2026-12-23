@@ -16,11 +16,11 @@ const Product = () => {
   const product = salesCards.find((p: any) => p.link === productId);
   return (
     <>
-      <Layout title="Товар">
+      <Layout title={`Товар | ${product?.title}`}>
         <div className="pt-[24px] pb-[80px]">
           <Container>
             <div className="mb-[24px]">
-              <ProductCrumbs />
+              <ProductCrumbs linkText={product?.title} />
             </div>
             {product ? product.link : "not found"}
             <ProductInfo />
