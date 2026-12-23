@@ -10,16 +10,35 @@ import Button from "@/shared/ui/button";
 import productSimilar1 from "@images/product-silimilar1.png";
 import productOil from "@images/product-oil-big.png";
 
-const ProductInfo = () => {
+interface ProductInfoProps {
+  title?: string;
+  articul?: number;
+  price?: string;
+  priceSales?: string;
+  brand?: string;
+  country?: string;
+  weight?: number;
+}
+
+const ProductInfo = ({
+  title,
+  articul,
+  price,
+  priceSales,
+  brand,
+  country,
+  weight,
+}: ProductInfoProps) => {
   return (
     <>
       <div className="mb-[120px]">
         <h1 className="text-[24px] leading-[150%] font-bold text-[#414141] mb-[16px]">
-          Масло ПРОСТОКВАШИНО сливочное в/с 82% фольга без змж, Россия, 180 г
+          {title}
+          {/* Масло ПРОСТОКВАШИНО сливочное в/с 82% фольга без змж, Россия, 180 г */}
         </h1>
         <header className="flex items-center gap-[24px] mb-[16px]">
           <div className="text-[12px] text-[#414141] leading-[150%]">
-            арт. 371431
+            арт. {articul}
           </div>
           <a href="#" className="flex items-center gap-[8px]">
             <Stars rating={2} />
@@ -70,7 +89,7 @@ const ProductInfo = () => {
             <div className="flex items-center justify-between mb-[16px]">
               <div className="flex flex-col">
                 <div className="text-[24px] mb-[6px] leading-[150%] text-[#606060]">
-                  192,69 ₽
+                  {price} ₽
                 </div>
                 <div className="text-[12px] text-[#BFBFBF] leading-[150%]">
                   Обычная цена
@@ -78,7 +97,7 @@ const ProductInfo = () => {
               </div>
               <div>
                 <div className="text-[#414141] text-[34px] leading-[150%] font-bold">
-                  108,99 ₽
+                  {priceSales} ₽
                 </div>
                 <div className="flex items-center gap-[8px] text-[12px] text-[#BFBFBF] leading-[150%]">
                   <span>С картой Северяночки</span>
@@ -111,15 +130,15 @@ const ProductInfo = () => {
             <div className="text-[12px] leading-[150%]">
               <div className="flex justify-between bg-[#F3F2F1] p-[4px_8px]">
                 <div className="text-[#414141]">Бренд</div>
-                <div className="font-bold">ПРОСТОКВАШИНО</div>
+                <div className="font-bold">{brand}</div>
               </div>
               <div className="flex justify-between p-[4px_8px]">
                 <div className="text-[#414141]">Страна производителя</div>
-                <div className="font-bold">Россия</div>
+                <div className="font-bold">{country}</div>
               </div>
               <div className="flex justify-between bg-[#F3F2F1] p-[4px_8px]">
                 <div className="text-[#414141]">Упаковка</div>
-                <div className="font-bold">180 г</div>
+                <div className="font-bold">{weight} г</div>
               </div>
             </div>
           </div>
