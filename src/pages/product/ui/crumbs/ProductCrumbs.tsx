@@ -29,7 +29,6 @@ const ProductCrumbs = ({ linkText }: CrumbsProps) => {
         <ArrowIcon />
         <Link className="leading-[150%] text-[12px] text-[#8F8F8F] " to="#">
           {linkText}
-          {/* Масло ПРОСТОКВАШИНО сливочное в/с 82% фольга без змж, Россия, 180 г */}
         </Link>
       </div>
     </>

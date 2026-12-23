@@ -22,7 +22,6 @@ const Product = () => {
             <div className="mb-[24px]">
               <ProductCrumbs linkText={product?.title} />
             </div>
-            {product ? product.link : "not found"}
             <ProductInfo
               title={product?.title}
               articul={product?.articul}

@@ -9,6 +9,7 @@ import Stars from "@/widgets/icons/stars/Stars";
 import Button from "@/shared/ui/button";
 import productSimilar1 from "@images/product-silimilar1.png";
 import productOil from "@images/product-oil-big.png";
+import { useState } from "react";
 
 interface ProductInfoProps {
   title?: string;
@@ -29,12 +30,12 @@ const ProductInfo = ({
   country,
   weight,
 }: ProductInfoProps) => {
+  const [infoView, setInfoView] = useState(false);
   return (
     <>
       <div className="mb-[120px]">
         <h1 className="text-[24px] leading-[150%] font-bold text-[#414141] mb-[16px]">
           {title}
-          {/* Масло ПРОСТОКВАШИНО сливочное в/с 82% фольга без змж, Россия, 180 г */}
         </h1>
         <header className="flex items-center gap-[24px] mb-[16px]">
           <div className="text-[12px] text-[#414141] leading-[150%]">
@@ -101,7 +102,21 @@ const ProductInfo = ({
                 </div>
                 <div className="flex items-center gap-[8px] text-[12px] text-[#BFBFBF] leading-[150%]">
                   <span>С картой Северяночки</span>
-                  <InfoIcon />
+                  <div
+                    className="relative cursor-pointer"
+                    onMouseEnter={() => setInfoView(true)}
+                    onMouseLeave={() => {
+                      setInfoView(false);
+                    }}
+                  >
+                    <InfoIcon />
+                    {infoView && (
+                      <div className="absolute top-[100%] left-[100%] bg-[#fff] text-[#000] text-center p-[10px] shadow-[1px_2px_4px_rgba(0,0,0,0.1)] cursor-pointer">
+                        «Скидка 6% по карте лояльности „Северяночка“. Оформите
+                        карту на кассе или закажите с курьером!»
+                      </div>
+                    )}
+                  </div>
                 </div>
               </div>
             </div>
