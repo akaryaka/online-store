@@ -8,6 +8,7 @@ import ShoppingCart from "../icons/ShoppingCart";
 import { Skeleton } from "@mui/material";
 import { useEffect, useState } from "react";
 import IconCheckboxes from "@/shared/ui/lib/Favorites";
+import Counter from "@/shared/ui/counter/Counter";
 
 const Card = ({
   price = "0",
@@ -16,14 +17,23 @@ const Card = ({
   balance = "1",
   img,
   link,
-  counter = false,
-  clickEvent,
+  clientCount,
   type = "product",
   rating = 3,
 }: Props) => {
   const [loading, setLoading] = useState(false);
   const [activeFavorite, setActiveFavorite] = useState(false);
   const [activeBtnShopping, setActiveBtnShopping] = useState(true);
+  const [countValue, setCountValue] = useState<number>(clientCount);
+  const increment = () => {
+    setCountValue((value) => value + 1);
+  };
+
+  const decrement = () => {
+    if (countValue > 0) {
+      setCountValue((value) => value - 1);
+    }
+  };
 
   useEffect(() => {
     const timer = setTimeout(() => setLoading(true), 1000);
@@ -36,7 +46,6 @@ const Card = ({
 
   function handlerShop() {
     setActiveBtnShopping(!activeBtnShopping);
-    // alert(1);
   }
 
   return (
@@ -142,9 +151,9 @@ const Card = ({
           ) : (
             <Skeleton animation="wave" variant="text" width="100%" />
           )}
-          {!counter && (
+          {countValue < 1 ? (
             <Button
-              clickEvent={clickEvent}
+              clickEvent={() => setCountValue((c: number) => c + 1)}
               size="m"
               type="text-btn"
               accent="default"
@@ -152,10 +161,16 @@ const Card = ({
             >
               В корзину
             </Button>
+          ) : (
+            countValue != 0 && (
+              <Counter
+                width="100%"
+                increment={increment}
+                decrement={decrement}
+                value={countValue}
+              />
+            )
           )}
-          {/* {activeBtnShopping && ( */}
-
-          {/* )} */}
         </div>
       </div>
     </>

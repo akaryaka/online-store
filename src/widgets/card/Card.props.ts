@@ -9,5 +9,5 @@ export interface Props {
   favorites: boolean;
   link?: string;
   clickEvent?: any;
-  counter?: boolean;
+  clientCount?: any;
 }

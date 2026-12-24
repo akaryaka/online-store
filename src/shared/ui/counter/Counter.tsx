@@ -1,26 +1,39 @@
 import MinusIcon from "@/widgets/icons/MinusIcon";
 import PlusIcon from "@/widgets/icons/PlusIcon";
-import { useState } from "react";
+import { type DetailedHTMLProps, type HtmlHTMLAttributes } from "react";
+import cn from "classnames";
 
-const Counter = () => {
-  const [countValue, setCountValue] = useState(0);
-  const increment = () => {
-    setCountValue((value) => value + 1);
-  };
+interface CounterProps extends DetailedHTMLProps<
+  HtmlHTMLAttributes<HTMLDivElement>,
+  HTMLDivElement
+> {
+  value: number;
+  width?: string;
+  increment?: any;
+  decrement?: any;
+}
 
-  const decrement = () => {
-    if (countValue != 0) {
-      setCountValue((value) => value - 1);
-    }
-  };
-
+const Counter = ({
+  value,
+  increment,
+  decrement,
+  width = "100px",
+  className,
+  ...props
+}: CounterProps) => {
   return (
     <>
-      <div className="bg-[#70C05B] mt-[10px] mr-[16px] cursor-pointer flex gap-[8px] justify-center items-center rounded-[4px] w-[100px] h-[40px]">
+      <div
+        className={cn(
+          `bg-[#70C05B] mt-[10px] mr-[16px] cursor-pointer flex gap-[8px] justify-center items-center rounded-[4px] w-[${width}] h-[40px]`,
+          className,
+          { ...props },
+        )}
+      >
         <button onClick={decrement} className="cursor-pointer">
           <MinusIcon fill="#fff" />
         </button>
-        <span className="text-[#fff]">{countValue}</span>
+        <span className="text-[#fff]">{value}</span>
         <button onClick={increment} className="cursor-pointer">
           <PlusIcon fill="#fff" />
         </button>
