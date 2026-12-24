@@ -16,6 +16,8 @@ const Card = ({
   balance = "1",
   img,
   link,
+  counter = false,
+  clickEvent,
   type = "product",
   rating = 3,
 }: Props) => {
@@ -34,6 +36,7 @@ const Card = ({
 
   function handlerShop() {
     setActiveBtnShopping(!activeBtnShopping);
+    // alert(1);
   }
 
   return (
@@ -139,10 +142,9 @@ const Card = ({
           ) : (
             <Skeleton animation="wave" variant="text" width="100%" />
           )}
-
-          {activeBtnShopping && (
+          {!counter && (
             <Button
-              onClick={() => handlerShop()}
+              clickEvent={clickEvent}
               size="m"
               type="text-btn"
               accent="default"
@@ -151,6 +153,9 @@ const Card = ({
               В корзину
             </Button>
           )}
+          {/* {activeBtnShopping && ( */}
+
+          {/* )} */}
         </div>
       </div>
     </>

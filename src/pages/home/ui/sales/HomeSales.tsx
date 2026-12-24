@@ -16,6 +16,7 @@ const HomeSales = () => {
             return (
               <Card
                 type="sale"
+                clickEvent={() => console.log(1)}
                 key={card.id}
                 price={card.price}
                 priceSales={card.priceSales}

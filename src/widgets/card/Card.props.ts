@@ -8,4 +8,6 @@ export interface Props {
   rating: number;
   favorites: boolean;
   link?: string;
+  clickEvent?: any;
+  counter?: boolean;
 }
