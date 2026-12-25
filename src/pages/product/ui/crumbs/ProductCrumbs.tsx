@@ -3,9 +3,15 @@ import ArrowIcon from "@/widgets/icons/ArrowIcon";
 
 interface CrumbsProps {
   linkText?: string;
+  categoryText?: string;
+  categoryLink?: string;
 }
 
-const ProductCrumbs = ({ linkText }: CrumbsProps) => {
+const ProductCrumbs = ({
+  linkText,
+  categoryText,
+  categoryLink,
+}: CrumbsProps) => {
   return (
     <>
       <div className="flex items-center gap-[10px]">
@@ -22,12 +28,13 @@ const ProductCrumbs = ({ linkText }: CrumbsProps) => {
         <ArrowIcon />
         <Link
           className="leading-[150%] text-[12px] text-[#414141]"
-          to="/category"
+          to={categoryLink as string}
+          target="_blank"
         >
-          Молоко, сыр, яйцо
+          {categoryText}
         </Link>
         <ArrowIcon />
-        <Link className="leading-[150%] text-[12px] text-[#8F8F8F] " to="#">
+        <Link className="leading-[150%] text-[12px] text-[#8F8F8F]" to="#">
           {linkText}
         </Link>
       </div>

@@ -18,6 +18,7 @@ interface ProductInfoProps {
   priceSales?: string;
   brand?: string;
   country?: string;
+  img?: any;
   weight?: number;
 }
 
@@ -27,6 +28,7 @@ const ProductInfo = ({
   price,
   priceSales,
   brand,
+  img,
   country,
   weight,
 }: ProductInfoProps) => {
@@ -80,11 +82,7 @@ const ProductInfo = ({
           </div>
           <div className="relative w-[504px] h-[496px]  mr-[40px] cursor-pointer">
             <Sales className="absolute top-[20px] right-[20px]">-50%</Sales>
-            <img
-              className="w-[100%] h-[100%]"
-              src={productOil}
-              alt="productOil"
-            />
+            <img className="w-[100%] h-[100%]" src={img} alt="productOil" />
           </div>
           <div className="w-[376px] mr-[40px]">
             <div className="flex items-center justify-between mb-[16px]">

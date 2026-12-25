@@ -8,6 +8,7 @@ import ProductInfo from "./ui/info/ProductInfo";
 import ProductPurchases from "./ui/purchases/ProductPurchases";
 import { useParams } from "react-router";
 import { salesCards } from "@/entities/salesCards/list";
+import MyGallery from "@/widgets/gallery/Gallery";
 
 const Product = () => {
   const { productId } = useParams();
@@ -20,10 +21,15 @@ const Product = () => {
         <div className="pt-[24px] pb-[80px]">
           <Container>
             <div className="mb-[24px]">
-              <ProductCrumbs linkText={product?.title} />
+              <ProductCrumbs
+                categoryText={product?.category}
+                categoryLink={product?.categoryLink}
+                linkText={product?.title}
+              />
             </div>
             <ProductInfo
               title={product?.title}
+              img={product?.img}
               articul={product?.articul}
               price={product?.price}
               priceSales={product?.priceSales}
@@ -42,6 +48,9 @@ const Product = () => {
               </div>
             </div>
             <ProductSales />
+            <div className="h-[100vh]">
+              <MyGallery />
+            </div>
           </Container>
         </div>
       </Layout>
