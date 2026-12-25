@@ -114,7 +114,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   size="m"
                   type="text-btn"
                   icon
@@ -162,7 +162,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   size="m"
                   type="text-btn"
                   icon
@@ -210,7 +210,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   size="m"
                   type="text-btn"
                   leftIcon={<AlertTriangleIcon />}
@@ -290,7 +290,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   size="m"
                   leftIcon={<AlertCircleIcon />}
                   rightIcon={<ChevronDownIcon fill="#f2f2f2" />}
@@ -384,7 +384,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   type="text-btn"
                   size="m"
                   leftIcon={<BaqIcon />}
@@ -452,7 +452,7 @@ const OrderItems = () => {
               </div>
               <div>
                 <Button
-                  accent="default"
+                  accent="transparent"
                   type="text-btn"
                   size="m"
                   leftIcon={<CheckIcon fill="#fff" />}
@@ -500,7 +500,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<BaqIcon />}
@@ -512,7 +512,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<UploadIcon />}
@@ -695,7 +695,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<BaqIcon />}
@@ -707,7 +707,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<UploadIcon />}
@@ -778,7 +778,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<BaqIcon />}
@@ -790,7 +790,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<UploadIcon />}
@@ -872,7 +872,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<BaqIcon />}
@@ -884,7 +884,7 @@ const OrderItems = () => {
                 </div>
                 <div>
                   <Button
-                    accent="default"
+                    accent="transparent"
                     type="text-btn"
                     size="m"
                     leftIcon={<UploadIcon />}

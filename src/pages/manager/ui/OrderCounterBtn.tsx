@@ -17,7 +17,7 @@ const OrderCounterBtn = ({
   return (
     <>
       <Button
-        accent="default"
+        accent="transparent"
         type="text-btn"
         size={size}
         className={cn("flex items-center", className, bgButtons[accent], {
