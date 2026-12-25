@@ -1,6 +1,6 @@
-import FavoritesIcon from "../../icons/FavoritesIcon";
-import OrdersIcon from "../../icons/OrdersIcon";
-import ShoppingCart from "../../icons/ShoppingCart";
+import FavoritesIcon from "@widgets/icons/FavoritesIcon";
+import OrdersIcon from "@widgets/icons//OrdersIcon";
+import ShoppingCart from "@widgets/icons//ShoppingCart";
 
 export const menu = [
   {
