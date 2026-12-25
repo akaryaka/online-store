@@ -6,7 +6,7 @@ import CategoryTags from "./ui/tags/CategoryTags";
 import CategorySidebar from "./ui/sidebar/CategorySidebar";
 import CategoryCardList from "./ui/cardList/CategoryCardList";
 import { useParams } from "react-router";
-import { catalogList } from "@/entities/categories/catalogList";
+import { catalogList } from "@/entities/catalog/catalogList";
 
 const Category = () => {
   const { categoryId } = useParams();
@@ -14,24 +14,17 @@ const Category = () => {
 
   return (
     <>
-      <Layout title="Каталог | Молоко, сыр, яйцо">
-        {categotyItem ? (
-          <span>
-            {categotyItem.id}, {categotyItem.title}
-          </span>
-        ) : (
-          "not found"
-        )}
+      <Layout title={`Каталог | ${categotyItem?.title as string}`}>
         <div className="pt-[24px] pb-[80px]">
           <div className="mb-[27px]">
             <Container>
-              <CategoryCrumbs />
+              <CategoryCrumbs linkText={categotyItem?.title} />
             </Container>
           </div>
           <div>
             <Container>
               <Title size="l" className="mb-[60px]">
-                Молоко, сыр, яйцо
+                {categotyItem?.title}
               </Title>
               <CategoryTags />
               <div className="flex gap-[40px] justify-between">

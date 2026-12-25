@@ -18,7 +18,6 @@ export const catalogList = [
     title: "Молоко, сыр, яйцо",
     img: catalogBg1,
     link: "category1",
-    // link: "/catalog/category",
     size: "col-span-2",
   },
   {
@@ -26,7 +25,6 @@ export const catalogList = [
     title: "Хлеб",
     img: catalogBg2,
     link: "category2",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -34,7 +32,6 @@ export const catalogList = [
     title: "Фрукты и овощи",
     img: catalogBg3,
     link: "category3",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -42,7 +39,6 @@ export const catalogList = [
     title: "Замороженные продукты",
     img: catalogBg4,
     link: "category4",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -50,7 +46,6 @@ export const catalogList = [
     title: "Напитки",
     img: catalogBg5,
     link: "category5",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -58,7 +53,6 @@ export const catalogList = [
     title: "Кондитерские изделия",
     img: catalogBg6,
     link: "category6",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -66,7 +60,6 @@ export const catalogList = [
     title: "Чай, кофе",
     img: catalogBg7,
     link: "category7",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -74,7 +67,6 @@ export const catalogList = [
     title: "Бакалея",
     img: catalogBg8,
     link: "category8",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -82,7 +74,6 @@ export const catalogList = [
     title: "Здоровое питание",
     img: catalogBg9,
     link: "category9",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -90,7 +81,6 @@ export const catalogList = [
     title: "Зоотовары",
     img: catalogBg10,
     link: "category10",
-    // link: "/catalog/category",
     size: "col-span-2",
   },
   {
@@ -98,7 +88,6 @@ export const catalogList = [
     title: "Детское питание",
     img: catalogBg11,
     link: "category11",
-    // link: "/catalog/category",
     size: "",
   },
   {
@@ -106,7 +95,6 @@ export const catalogList = [
     title: "Мясо, птица, колбаса",
     img: catalogBg12,
     link: "category12",
-    // link: "/catalog/category",
     size: "col-span-2",
   },
   {
@@ -114,7 +102,6 @@ export const catalogList = [
     title: "Непродовольственные товары",
     img: catalogBg13,
     link: "category13",
-    // link: "/catalog/category",
     size: "",
   },
 ];

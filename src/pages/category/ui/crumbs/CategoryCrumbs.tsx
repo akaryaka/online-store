@@ -1,7 +1,11 @@
 import { Link } from "react-router";
 import ArrowIcon from "@/widgets/icons/ArrowIcon";
 
-const CategoryCrumbs = () => {
+interface CategoryCrumbsProps {
+  linkText?: string;
+}
+
+const CategoryCrumbs = ({ linkText }: CategoryCrumbsProps) => {
   return (
     <>
       <div className="flex items-center gap-[10px]">
@@ -20,7 +24,7 @@ const CategoryCrumbs = () => {
           className="leading-[150%] text-[12px] text-[#8F8F8F]"
           to="/category"
         >
-          Молоко, сыр, яйцо
+          {linkText}
         </Link>
       </div>
     </>

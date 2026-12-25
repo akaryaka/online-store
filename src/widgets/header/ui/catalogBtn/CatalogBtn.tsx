@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { useState } from "react";
 import Container from "@/widgets/container/Container";
-import { catalogList } from "@/entities/categories/catalogList";
+import { catalogList } from "@/entities/catalog/catalogList";
 import { createPortal } from "react-dom";
 
 const CatalogBtn = () => {
