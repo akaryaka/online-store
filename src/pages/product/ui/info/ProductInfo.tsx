@@ -3,13 +3,14 @@ import Sales from "@/shared/ui/sales";
 import BellOf from "@/widgets/icons/BellOf";
 import FavoritesIcon from "@/widgets/icons/FavoritesIcon";
 import InfoIcon from "@/widgets/icons/InfoIcon";
-import SharedIcon from "@/widgets/icons/SharedIcon";
+// import SharedIcon from "@/widgets/icons/SharedIcon";
 import SmileIcon from "@/widgets/icons/SmileIcont";
 import Stars from "@/widgets/icons/stars/Stars";
 import Button from "@/shared/ui/button";
 import productSimilar1 from "@images/product-silimilar1.png";
 import productOil from "@images/product-oil-big.png";
 import { useState } from "react";
+import { ShareSocial } from "react-share-social";
 
 interface ProductInfoProps {
   title?: string;
@@ -21,7 +22,23 @@ interface ProductInfoProps {
   img?: any;
   weight?: number;
 }
-
+const style = {
+  root: {
+    background: "linear-gradient(45deg, #FE6B8B 30%, #FF8E53 90%)",
+    borderRadius: 3,
+    border: 0,
+    boxShadow: "0 3px 5px 2px rgba(255, 105, 135, .3)",
+    color: "white",
+  },
+  copyContainer: {
+    border: "1px solid blue",
+    background: "rgb(0,0,0,0.7)",
+  },
+  title: {
+    color: "aquamarine",
+    fontStyle: "italic",
+  },
+};
 const ProductInfo = ({
   title,
   articul,
@@ -33,6 +50,7 @@ const ProductInfo = ({
   weight,
 }: ProductInfoProps) => {
   const [infoView, setInfoView] = useState(false);
+
   return (
     <>
       <div className="mb-[120px]">
@@ -49,12 +67,12 @@ const ProductInfo = ({
               3 отзыва
             </span>
           </a>
-          <button className="flex items-center gap-[8px] cursor-pointer">
-            <SharedIcon />
-            <span className="text-[12px] leading-[150%] text-[#606060]">
-              Поделиться
-            </span>
-          </button>
+          <ShareSocial
+            title=" Поделиться"
+            socialTypes={["ok"]}
+            url={"https://ok.ru/"}
+            style={style}
+          />
           <button className="flex items-center gap-[8px] cursor-pointer">
             <FavoritesIcon />
             <span className="text-[12px] leading-[150%] text-[#606060]">

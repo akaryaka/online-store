@@ -26,6 +26,7 @@
     "react-helmet-async": "^3.0.0",
     "react-image-gallery": "^2.1.2",
     "react-redux": "^9.3.1",
+    "react-share-social": "^0.1.60",
     "redux": "^5.0.1",
     "redux-thunk": "^3.1.0",
     "swiper": "^14.4.0"
