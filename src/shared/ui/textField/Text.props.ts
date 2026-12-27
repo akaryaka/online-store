@@ -8,4 +8,5 @@ export interface Props extends DetailedHTMLProps<
   value?: string | any;
   type?: string;
   icon?: ReactNode;
+  onChange: any;
 }
