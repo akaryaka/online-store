@@ -5,7 +5,6 @@ import type { GalleryItem, ImageGalleryRef } from "react-image-gallery";
 import product1 from "@images/product1.png";
 import product2 from "@images/product2.png";
 import product3 from "@images/product3.png";
-// import product4 from "@images/product4.png";
 import productOil from "@images/product-oil-big.png";
 
 const images: GalleryItem[] = [

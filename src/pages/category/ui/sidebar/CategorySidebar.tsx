@@ -61,15 +61,12 @@ const CategorySidebar = () => {
         <ul className="mb-[40px]">
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
             <span>Молоко</span>
-            <span>| место для чекбокса</span>
           </li>
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
             <span>Сливки</span>
-            <span>| место для чекбокса</span>
           </li>
           <li className="mb-[10px] p-[10px] text-[#414141] text-[16px] leading-[150%]">
             <span>Яйцо</span>
-            <span>| место для чекбокса</span>
           </li>
         </ul>
         <div className="flex items-center gap-[10px] mb-[40px]">

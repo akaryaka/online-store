@@ -3,7 +3,6 @@ import Sales from "@/shared/ui/sales";
 import BellOf from "@/widgets/icons/BellOf";
 import FavoritesIcon from "@/widgets/icons/FavoritesIcon";
 import InfoIcon from "@/widgets/icons/InfoIcon";
-// import SharedIcon from "@/widgets/icons/SharedIcon";
 import SmileIcon from "@/widgets/icons/SmileIcont";
 import Stars from "@/widgets/icons/stars/Stars";
 import Button from "@/shared/ui/button";
