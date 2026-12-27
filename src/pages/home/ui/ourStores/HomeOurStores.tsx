@@ -7,11 +7,8 @@ import { Map } from "./Map";
 const HomeOurStores = () => {
   const [idActive, setIdActive] = useState(1);
   const [activeMap, setActiveMap] = useState(true);
-  const [coord, setCoord] = useState([0, 0, 0, 0]);
 
-  function changeMark() {
-    setCoord([37.588144, 55.733842, 37.588144, 55.733842]);
-  }
+  const coord = buttons[idActive - 1].coords;
 
   return (
     <>
@@ -62,7 +59,6 @@ const HomeOurStores = () => {
           ) : (
             <span>Ошибка загрузки карты</span>
           )}
-          <button onClick={changeMark}>set coord</button>
         </div>
       </div>
     </>

@@ -2,6 +2,7 @@ export const buttons = [
   {
     id: 1,
     text: "п.Щельяюр",
+    coords: [53.417914, 65.325869, 53.417914, 65.325869],
     type: "text-btn",
     size: "s",
     accent: "greyscale",
@@ -10,6 +11,7 @@ export const buttons = [
   {
     id: 2,
     text: "д.Вертеп",
+    coords: [53.204025, 65.298894, 53.204025, 65.298894],
     type: "text-btn",
     size: "s",
     accent: "greyscale",
@@ -18,6 +20,7 @@ export const buttons = [
   {
     id: 3,
     text: "с.Краснобор",
+    coords: [53.285251, 65.294898, 53.285251, 65.294898],
     type: "text-btn",
     size: "s",
     accent: "greyscale",
@@ -26,6 +29,7 @@ export const buttons = [
   {
     id: 4,
     text: "д.Диюр",
+    coords: [53.359892, 65.277609, 53.359892, 65.277609],
     type: "text-btn",
     size: "s",
     accent: "greyscale",
