@@ -4,7 +4,6 @@ import {
   YMapDefaultSchemeLayer,
   YMapMarker,
 } from "@/entities/map/map";
-// import from "."
 
 interface MapProps {
   centerLang: number;
@@ -28,9 +27,9 @@ export const Map = ({
         <YMapDefaultSchemeLayer />
         <YMapDefaultFeaturesLayer />
         <YMapMarker coordinates={[coordLang, coordLat]} draggable={false}>
-          <div style={{ width: "10px", height: "10px", background: "red" }}>
-            {/* <img src={} alt="" /> */}
-          </div>
+          <div
+            style={{ width: "10px", height: "10px", background: "red" }}
+          ></div>
         </YMapMarker>
       </YMap>
     </>

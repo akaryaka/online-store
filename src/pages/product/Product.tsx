@@ -38,7 +38,7 @@ const Product = () => {
               weight={product?.weight}
             />
             <ProductPurchases />
-            <div className="reviews mb-[120px]">
+            <div id="reviews" className="reviews mb-[120px]">
               <header className="flex justify-between items-center mb-[40px] pr-[7px]">
                 <h2 className="text-[36px] font-bold">Отзывы</h2>
               </header>

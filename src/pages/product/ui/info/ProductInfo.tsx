@@ -60,7 +60,7 @@ const ProductInfo = ({
           <div className="text-[12px] text-[#414141] leading-[150%]">
             арт. {articul}
           </div>
-          <a href="#" className="flex items-center gap-[8px]">
+          <a href="#reviews" className="flex items-center gap-[8px]">
             <Stars rating={2} />
             <span className="underline text-[#414141] text-[14px] leading-[150%]">
               3 отзыва
