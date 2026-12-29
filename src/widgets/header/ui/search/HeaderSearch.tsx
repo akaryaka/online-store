@@ -28,10 +28,10 @@ const HeaderSearch = () => {
 
   return (
     <>
-      <div className="relative  w-[435px]">
+      <div className="relative w-[435px] mr-[40px]">
         <TextField
           value={searchTerm}
-          className="mr-[40px] max-[1300px]:mr-[20px] max-[1300px]:w-[336px] w-[100%] max-[991px]:mr-[10px] max-[767px]:w-[257px] max-[767px]:mr-[0] max-[375px]:w-[230px]"
+          className="max-[1300px]:mr-[20px] max-[1300px]:w-[336px] w-[100%] max-[991px]:mr-[10px] max-[767px]:w-[257px] max-[767px]:mr-[0] max-[375px]:w-[230px]"
           placeholder="Найти товар"
           onChange={(e) => setSearchTerm(e.target.value)}
         >
