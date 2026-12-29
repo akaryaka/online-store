@@ -2,8 +2,10 @@ import { newProducts } from "@/entities/newProducts/list";
 import Card from "@/widgets/card/Card";
 import Title from "@/shared/ui/title";
 import LinkHome from "../link/LinkHome";
+import { useState } from "react";
 
 const HomeNewProducts = () => {
+  const [clientCount, setClientCount] = useState(0);
   return (
     <>
       <div className="pt-[80px] max-[767px]:pt-[40px] ml-[auto] mr-[auto]">
@@ -16,6 +18,10 @@ const HomeNewProducts = () => {
             return (
               <Card
                 type="product"
+                clickEvent={() => {
+                  setClientCount((c) => c + 1);
+                }}
+                clientCount={clientCount}
                 price={card.price}
                 img={card.img}
                 favorites={card.favorites}
