@@ -3,9 +3,14 @@ import ContactsStore from "./ui/ContactsStore";
 import { useState } from "react";
 import { buttons } from "@/entities/map/buttons";
 import { storeList } from "@/entities/contacts/storeList";
+// import ContactsMap from "../map/ContactsMap";
+import { ContactsMap } from "../map/ContactsMap";
 
 const ContactsStores = () => {
   const [idActive, setIdActive] = useState(1);
+  const [activeMap, setActiveMap] = useState(true);
+  const coord = buttons[idActive - 1].coords;
+
   return (
     <>
       <div>
@@ -44,12 +49,29 @@ const ContactsStores = () => {
             return (
               <ContactsStore
                 // member expressions
+                key={store.id}
                 marketIcon={<store.marketIcon />}
                 locationIcon={<store.locationIcon />}
                 phoneNumber={store.phoneNumber}
               />
             );
           })}
+        </div>
+        <div className="h-[354px] w-[100%]">
+          {activeMap ? (
+            <ContactsMap
+              // centerLang={0}
+              // centerLat={0}
+              // coordLang={0}
+              // coordLat={0} //
+              centerLang={coord[0]}
+              centerLat={coord[1]}
+              coordLang={coord[2]}
+              coordLat={coord[3]}
+            />
+          ) : (
+            <span>Ошибка загрузки карты</span>
+          )}
         </div>
       </div>
     </>

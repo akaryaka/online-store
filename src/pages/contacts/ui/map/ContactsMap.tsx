@@ -1,37 +1,35 @@
-import React from "react";
-import ReactDOM from "react-dom";
+import {
+  YMap,
+  YMapDefaultFeaturesLayer,
+  YMapDefaultSchemeLayer,
+  YMapMarker,
+} from "@/entities/map/map";
 
-declare global {
-  interface Window {
-    ymaps3: any;
-  }
+interface MapProps {
+  centerLang: number;
+  centerLat: number;
+  coordLang: number;
+  coordLat: number;
 }
 
-const ymaps3Reactify = await window.ymaps3.import("@yandex/ymaps3-reactify");
-const reactify = ymaps3Reactify.reactify.bindTo(React, ReactDOM);
-const { YMap, YMapDefaultSchemeLayer, YMapDefaultFeaturesLayer, YMapMarker } =
-  reactify.module(window.ymaps3);
-
-const ContactsMap = () => {
+export const ContactsMap = ({
+  centerLang,
+  centerLat,
+  coordLang,
+  coordLat,
+}: MapProps) => {
   return (
     <>
-      <div className="map w-[100%] h-[354px] bg-[grey]">
-        <YMap
-          location={{ center: [37.588144, 55.733842], zoom: 9 }}
-          mode="vector"
-        >
-          <YMapDefaultSchemeLayer />
-          <YMapDefaultFeaturesLayer />
-
-          <YMapMarker coordinates={[37.588144, 55.733842]} draggable={true}>
-            <section>
-              <h1>You can drag this header</h1>
-            </section>
-          </YMapMarker>
-        </YMap>
-      </div>
+      <YMap
+        location={{ center: [centerLang, centerLat], zoom: 12 }}
+        mode="vector"
+      >
+        <YMapDefaultSchemeLayer />
+        <YMapDefaultFeaturesLayer />
+        <YMapMarker coordinates={[coordLang, coordLat]} draggable={false}>
+          <div className="w-[15px] h-[15px] bg-primary rounded-[100%]"></div>
+        </YMapMarker>
+      </YMap>
     </>
   );
 };
-
-export default ContactsMap;
