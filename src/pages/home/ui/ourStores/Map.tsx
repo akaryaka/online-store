@@ -27,9 +27,7 @@ export const Map = ({
         <YMapDefaultSchemeLayer />
         <YMapDefaultFeaturesLayer />
         <YMapMarker coordinates={[coordLang, coordLat]} draggable={false}>
-          <div
-            style={{ width: "10px", height: "10px", background: "red" }}
-          ></div>
+          <div className="w-[15px] h-[15px] bg-primary rounded-[100%]"></div>
         </YMapMarker>
       </YMap>
     </>
