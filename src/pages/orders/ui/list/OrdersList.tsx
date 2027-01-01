@@ -4,8 +4,11 @@ import EyeIcon from "@/widgets/icons/EyeIcon";
 import Card from "@/widgets/card/Card";
 import product1 from "@images/product1.png";
 import Notice from "@/shared/ui/notice/Notice";
+import { useState } from "react";
 
 const OrdersList = () => {
+  const [clientCount, setClientCount] = useState(0);
+
   return (
     <>
       <div>
@@ -41,32 +44,12 @@ const OrdersList = () => {
               price="77,99"
               title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
               type="balance"
+              // type="sale"
+              clickEvent={() => {
+                setClientCount((c) => c + 1);
+              }}
+              clientCount={clientCount}
               balance="1"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price="77,99"
-              title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-              type="balance"
-              balance="2"
-              img={product1}
-              rating={2}
-            />{" "}
-            <Card
-              favorites
-              price="77,99"
-              title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-              type="balance"
-              img={product1}
-              rating={2}
-            />{" "}
-            <Card
-              favorites
-              price="77,99"
-              title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
-              type="balance"
               img={product1}
               rating={2}
             />
@@ -110,34 +93,15 @@ const OrdersList = () => {
           </header>
           <div className="grid grid-cols-4 grid-rows-1 gap-[40px] mb-[40px]">
             <Card
+              type="sale"
+              clickEvent={() => {
+                setClientCount((c) => c + 1);
+              }}
+              clientCount={clientCount}
               favorites
               price=""
               title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
+              // type="product"
               img={product1}
               rating={2}
             />
@@ -174,30 +138,11 @@ const OrdersList = () => {
               price=""
               title=""
               type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
+              // type="sale"
+              clickEvent={() => {
+                setClientCount((c) => c + 1);
+              }}
+              clientCount={clientCount}
               img={product1}
               rating={2}
             />
@@ -234,30 +179,11 @@ const OrdersList = () => {
               price=""
               title=""
               type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
-              img={product1}
-              rating={2}
-            />
-            <Card
-              favorites
-              price=""
-              title=""
-              type="product"
+              // type="sale"
+              clickEvent={() => {
+                setClientCount((c) => c + 1);
+              }}
+              clientCount={clientCount}
               img={product1}
               rating={2}
             />
