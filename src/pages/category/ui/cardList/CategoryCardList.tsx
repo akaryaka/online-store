@@ -9,6 +9,8 @@ import { list } from "@/entities/cards/list";
 import { useState } from "react";
 
 const CategoryCardList = () => {
+  const [clientCount, setClientCount] = useState(0);
+
   const [tagsFavorites, setTagsFavorites] = useState([
     { id: 1, text: "Фильтр 4", visible: true },
     { id: 2, text: "Цена от 99 до 2599", visible: true },
@@ -54,6 +56,11 @@ const CategoryCardList = () => {
           {list.map((item: any) => (
             <Card
               type="product"
+              // type="sale"
+              clickEvent={() => {
+                setClientCount((c) => c + 1);
+              }}
+              clientCount={clientCount}
               title={item.title}
               favorites={false}
               price={item.price}

@@ -3,8 +3,11 @@ import product1 from "@images/product1.png";
 import product2 from "@images/product2.png";
 import product3 from "@images/product3.png";
 import product4 from "@images/product4.png";
+import { useState } from "react";
 
 const ProductPurchases = () => {
+  const [clientCount, setClientCount] = useState(0);
+
   return (
     <>
       <div className="ml-[auto] mr-[auto] mb-[120px]">
@@ -17,7 +20,11 @@ const ProductPurchases = () => {
             rating={2}
             price={""}
             title={""}
-            type={""}
+            type="sale"
+            clickEvent={() => {
+              setClientCount((c) => c + 1);
+            }}
+            clientCount={clientCount}
             favorites={false}
           />
           <Card
@@ -25,7 +32,11 @@ const ProductPurchases = () => {
             rating={3}
             price={""}
             title={""}
-            type={""}
+            type="sale"
+            clickEvent={() => {
+              setClientCount((c) => c + 1);
+            }}
+            clientCount={clientCount}
             favorites={false}
           />
           <Card
@@ -33,7 +44,11 @@ const ProductPurchases = () => {
             rating={5}
             price={""}
             title={""}
-            type={""}
+            type="sale"
+            clickEvent={() => {
+              setClientCount((c) => c + 1);
+            }}
+            clientCount={clientCount}
             favorites={false}
           />
           <Card
@@ -41,7 +56,11 @@ const ProductPurchases = () => {
             rating={4}
             price={""}
             title={""}
-            type={""}
+            type="sale"
+            clickEvent={() => {
+              setClientCount((c) => c + 1);
+            }}
+            clientCount={clientCount}
             favorites={false}
           />
         </div>
