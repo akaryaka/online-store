@@ -11,6 +11,7 @@ import { tagsList } from "@/entities/favorites/tagsList";
 
 const FavoritesContent = () => {
   const [tagsFavorites, setTagsFavorites] = useState(tagsList);
+  const [clientCount, setClientCount] = useState(0);
 
   const clearTags = () => {
     setTagsFavorites([]);
@@ -51,7 +52,12 @@ const FavoritesContent = () => {
         </div>
         <div className="cards grid grid-cols-3 grid-rows-2 gap-[40px] mb-[40px]">
           <Card
-            type="product"
+            type="sale"
+            clickEvent={() => {
+              setClientCount((c) => c + 1);
+            }}
+            clientCount={clientCount}
+            // type="product"
             title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
             price="139,99"
             favorites={false}
